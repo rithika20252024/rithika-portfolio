@@ -1,0 +1,282 @@
+[
+  {
+    "name": "matchrank",
+    "language": "Go",
+    "description": "Gaming leaderboard with Go, Kafka, Node.js, and PostgreSQL.",
+    "kind": "Private",
+    "url": "https://github.com/rithika20252024/matchrank"
+  },
+  {
+    "name": "OpsReady",
+    "language": "Java",
+    "description": "Java and React platform operations lab for certificate remediation, audit trails, and recovery drills.",
+    "kind": "Private",
+    "url": "https://github.com/rithika20252024/OpsReady"
+  },
+  {
+    "name": "NexusPay",
+    "language": "TypeScript",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/NexusPay"
+  },
+  {
+    "name": "Clearinghouse-Lab",
+    "language": "JavaScript",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/Clearinghouse-Lab"
+  },
+  {
+    "name": "money-risk",
+    "language": "TypeScript",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/money-risk"
+  },
+  {
+    "name": "manets",
+    "language": "Python",
+    "description": "",
+    "kind": "Private",
+    "url": "https://github.com/rithika20252024/manets"
+  },
+  {
+    "name": "fault-tolerant-payment-processing-engine-with-a-double-entry-ledger-and-reconciliation-system",
+    "language": "Python",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/fault-tolerant-payment-processing-engine-with-a-double-entry-ledger-and-reconciliation-system"
+  },
+  {
+    "name": "arq",
+    "language": "Python",
+    "description": "",
+    "kind": "Private",
+    "url": "https://github.com/rithika20252024/arq"
+  },
+  {
+    "name": "Adaptive-Resource-Quarantine",
+    "language": "Python",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/Adaptive-Resource-Quarantine"
+  },
+  {
+    "name": "optiguardfinal",
+    "language": "Python",
+    "description": "",
+    "kind": "Private",
+    "url": "https://github.com/rithika20252024/optiguardfinal"
+  },
+  {
+    "name": "os",
+    "language": "Other",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/os"
+  },
+  {
+    "name": "taskflow",
+    "language": "Java",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/taskflow"
+  },
+  {
+    "name": "paystream",
+    "language": "Java",
+    "description": "Payment processing backend with idempotency keys, immutable ledger records, optimistic locking, and concurrent transaction testing.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/paystream",
+    "title": "PayStream \u2014 Payment & Double-Entry Ledger Engine",
+    "technologies": "Java 17, Spring Boot, JPA, H2, Docker, JUnit 5"
+  },
+  {
+    "name": "taskflowp",
+    "language": "Java",
+    "description": "Team workspaces and task management with validated REST APIs, role-based authentication, Stripe Checkout, API integration tests, and GitHub Actions CI.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/taskflowp",
+    "title": "TaskFlow Pro \u2014 Team Workflow Platform",
+    "technologies": "Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker"
+  },
+  {
+    "name": "AI-Powered-Customer-Support-Automation-for-companies",
+    "language": "TypeScript",
+    "description": "Intent classification and conditional department-agent routing, retrieval-augmented responses, persistent conversation memory, and human approval for sensitive actions.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/AI-Powered-Customer-Support-Automation-for-companies",
+    "title": "AI-Powered Customer Support Automation",
+    "technologies": "Python, LangGraph, LangChain, RAG, SQLite, React, TypeScript"
+  },
+  {
+    "name": "quarn",
+    "language": "Other",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/quarn"
+  },
+  {
+    "name": "quarant",
+    "language": "Python",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/quarant"
+  },
+  {
+    "name": "quarantine",
+    "language": "TypeScript",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/quarantine"
+  },
+  {
+    "name": "pulsepay-payment-performance-lab",
+    "language": "JavaScript",
+    "description": "Stripe test-mode payment workflows with verified webhooks and duplicate-event handling. A reliability dashboard explores latency percentiles, request sources, and CSV exports.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/pulsepay-payment-performance-lab",
+    "title": "PulsePay \u2014 Payment Reliability Desk",
+    "technologies": "React, Node.js, Stripe, Vite, PostgreSQL"
+  },
+  {
+    "name": "ml",
+    "language": "Python",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/ml"
+  },
+  {
+    "name": "optiguard",
+    "language": "Python",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/optiguard"
+  },
+  {
+    "name": "exaguard-ai",
+    "language": "TypeScript",
+    "description": "An AI security gateway with prompt-injection detection, PII redaction, MCP tool-call inspection, telemetry analytics, and a monitoring dashboard.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/exaguard-ai",
+    "title": "ExaGuard AI \u2014 Agent Governance & Observability",
+    "technologies": "Python, FastAPI, React, TypeScript, Exasol, MCP, Docker"
+  },
+  {
+    "name": "exaguard",
+    "language": "Other",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/exaguard"
+  },
+  {
+    "name": "manet",
+    "language": "Python",
+    "description": "AI-driven routing research for mobile ad-hoc networks, using graph neural networks, adversarial learning, Bayesian calibration, and simulation trace processing.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/manet",
+    "title": "RESILIENT-MANET \u2014 Secure Routing Research",
+    "technologies": "NS-3, C++17, Python, PyTorch, GNN"
+  },
+  {
+    "name": "ratelimiting",
+    "language": "Java",
+    "description": "Thread-safe API traffic control using Token Bucket, Sliding Window Log, and Fixed Window Counter strategies, with Strategy and Factory patterns and concurrency tests.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/ratelimiting",
+    "title": "RateShield \u2014 API Rate Limiter & Gateway",
+    "technologies": "Java 17, Spring Boot, Multithreading"
+  },
+  {
+    "name": "AIRISI",
+    "language": "TypeScript",
+    "description": "AI-powered real-time airfare intelligence and price index system.",
+    "kind": "Fork",
+    "url": "https://github.com/rithika20252024/AIRISI"
+  },
+  {
+    "name": "AIRIS",
+    "language": "TypeScript",
+    "description": "AI-powered real-time airfare intelligence and price index system.",
+    "kind": "Private",
+    "url": "https://github.com/rithika20252024/AIRIS"
+  },
+  {
+    "name": "college_assistant",
+    "language": "Python",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/college_assistant"
+  },
+  {
+    "name": "Roadmaps-Resource-Overview",
+    "language": "Other",
+    "description": "Resource repository forked from nirmaltodwal7/Roadmaps-Resource-Overview.",
+    "kind": "Fork",
+    "url": "https://github.com/rithika20252024/Roadmaps-Resource-Overview"
+  },
+  {
+    "name": "Rag-chat-box",
+    "language": "Other",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/Rag-chat-box"
+  },
+  {
+    "name": "FAANG-Coding-Interview-Questions",
+    "language": "Other",
+    "description": "A curated list of coding questions. Forked from ombharatiya/FAANG-Coding-Interview-Questions.",
+    "kind": "Fork",
+    "url": "https://github.com/rithika20252024/FAANG-Coding-Interview-Questions"
+  },
+  {
+    "name": "bhoomiSetu",
+    "language": "JavaScript",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/bhoomiSetu"
+  },
+  {
+    "name": "campus-complaint-portal",
+    "language": "EJS",
+    "description": "",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/campus-complaint-portal"
+  },
+  {
+    "name": "EDTA-Credit-Project",
+    "language": "Jupyter Notebook",
+    "description": "Exploratory data analysis on credit data to investigate patterns, trends, and risk factors.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/EDTA-Credit-Project"
+  },
+  {
+    "name": "Hate-Speech-Identification-model",
+    "language": "Jupyter Notebook",
+    "description": "NLP text classification for identifying hate speech.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/Hate-Speech-Identification-model"
+  },
+  {
+    "name": "Heart-Disease-Prediction-system",
+    "language": "Jupyter Notebook",
+    "description": "Machine learning prediction with feature selection and data preprocessing.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/Heart-Disease-Prediction-system"
+  },
+  {
+    "name": "Smart-Street-Light-ESP32",
+    "language": "C++",
+    "description": "ESP32-based intelligent street lighting system.",
+    "kind": "Private",
+    "url": "https://github.com/rithika20252024/Smart-Street-Light-ESP32"
+  },
+  {
+    "name": "forage-midas",
+    "language": "Java",
+    "description": "Fork of the completed JPMC Advanced Software Engineering Forage program project from vagabond-systems/forage-midas-complete.",
+    "kind": "Fork",
+    "url": "https://github.com/rithika20252024/forage-midas"
+  }
+]
