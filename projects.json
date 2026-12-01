@@ -30,9 +30,12 @@
   {
     "name": "money-risk",
     "language": "TypeScript",
-    "description": "",
+    "description": "Financial reconciliation with deterministic matching, anonymized break analysis, governed adjustment proposals, audit trails, and reversible ledger changes.",
     "kind": "Project",
-    "url": "https://github.com/rithika20252024/money-risk"
+    "url": "https://github.com/rithika20252024/money-risk",
+    "demo_url": "https://reconguard-two.vercel.app/",
+    "title": "ReconGuard \u2014 Money, Risk & Reconciliation",
+    "technologies": "Python, React, TypeScript, Exasol"
   },
   {
     "name": "manets",
@@ -138,7 +141,8 @@
     "kind": "Project",
     "url": "https://github.com/rithika20252024/pulsepay-payment-performance-lab",
     "title": "PulsePay \u2014 Payment Reliability Desk",
-    "technologies": "React, Node.js, Stripe, Vite, PostgreSQL"
+    "technologies": "React, Node.js, Stripe, Vite, PostgreSQL",
+    "demo_url": "https://pulsepay-payment-performance-lab-nine.vercel.app/"
   },
   {
     "name": "ml",
@@ -161,7 +165,8 @@
     "kind": "Project",
     "url": "https://github.com/rithika20252024/exaguard-ai",
     "title": "ExaGuard AI \u2014 Agent Governance & Observability",
-    "technologies": "Python, FastAPI, React, TypeScript, Exasol, MCP, Docker"
+    "technologies": "Python, FastAPI, React, TypeScript, Exasol, MCP, Docker",
+    "demo_url": "https://exaguard-ai-delta.vercel.app/"
   },
   {
     "name": "exaguard",
