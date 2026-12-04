@@ -34,7 +34,7 @@
     "kind": "Project",
     "url": "https://github.com/rithika20252024/money-risk",
     "demo_url": "https://reconguard-two.vercel.app/",
-    "title": "ReconGuard \u2014 Money, Risk & Reconciliation",
+    "title": "ReconGuard — Money, Risk & Reconciliation",
     "technologies": "Python, React, TypeScript, Exasol"
   },
   {
@@ -92,7 +92,7 @@
     "description": "Payment processing backend with idempotency keys, immutable ledger records, optimistic locking, and concurrent transaction testing.",
     "kind": "Project",
     "url": "https://github.com/rithika20252024/paystream",
-    "title": "PayStream \u2014 Payment & Double-Entry Ledger Engine",
+    "title": "PayStream — Payment & Double-Entry Ledger Engine",
     "technologies": "Java 17, Spring Boot, JPA, H2, Docker, JUnit 5"
   },
   {
@@ -101,8 +101,9 @@
     "description": "Team workspaces and task management with validated REST APIs, role-based authentication, Stripe Checkout, API integration tests, and GitHub Actions CI.",
     "kind": "Project",
     "url": "https://github.com/rithika20252024/taskflowp",
-    "title": "TaskFlow Pro \u2014 Team Workflow Platform",
-    "technologies": "Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker"
+    "title": "TaskFlow Pro — Team Workflow Platform",
+    "technologies": "Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker",
+    "demo_url": "https://taskflow-flax-nu.vercel.app/"
   },
   {
     "name": "AI-Powered-Customer-Support-Automation-for-companies",
@@ -111,7 +112,8 @@
     "kind": "Project",
     "url": "https://github.com/rithika20252024/AI-Powered-Customer-Support-Automation-for-companies",
     "title": "AI-Powered Customer Support Automation",
-    "technologies": "Python, LangGraph, LangChain, RAG, SQLite, React, TypeScript"
+    "technologies": "Python, LangGraph, LangChain, RAG, SQLite, React, TypeScript",
+    "demo_url": "https://ai-powered-customer-support-automat-xi.vercel.app/"
   },
   {
     "name": "quarn",
@@ -140,7 +142,7 @@
     "description": "Stripe test-mode payment workflows with verified webhooks and duplicate-event handling. A reliability dashboard explores latency percentiles, request sources, and CSV exports.",
     "kind": "Project",
     "url": "https://github.com/rithika20252024/pulsepay-payment-performance-lab",
-    "title": "PulsePay \u2014 Payment Reliability Desk",
+    "title": "PulsePay — Payment Reliability Desk",
     "technologies": "React, Node.js, Stripe, Vite, PostgreSQL",
     "demo_url": "https://pulsepay-payment-performance-lab-nine.vercel.app/"
   },
@@ -164,7 +166,7 @@
     "description": "An AI security gateway with prompt-injection detection, PII redaction, MCP tool-call inspection, telemetry analytics, and a monitoring dashboard.",
     "kind": "Project",
     "url": "https://github.com/rithika20252024/exaguard-ai",
-    "title": "ExaGuard AI \u2014 Agent Governance & Observability",
+    "title": "ExaGuard AI — Agent Governance & Observability",
     "technologies": "Python, FastAPI, React, TypeScript, Exasol, MCP, Docker",
     "demo_url": "https://exaguard-ai-delta.vercel.app/"
   },
@@ -181,7 +183,7 @@
     "description": "AI-driven routing research for mobile ad-hoc networks, using graph neural networks, adversarial learning, Bayesian calibration, and simulation trace processing.",
     "kind": "Project",
     "url": "https://github.com/rithika20252024/manet",
-    "title": "RESILIENT-MANET \u2014 Secure Routing Research",
+    "title": "RESILIENT-MANET — Secure Routing Research",
     "technologies": "NS-3, C++17, Python, PyTorch, GNN"
   },
   {
@@ -190,7 +192,7 @@
     "description": "Thread-safe API traffic control using Token Bucket, Sliding Window Log, and Fixed Window Counter strategies, with Strategy and Factory patterns and concurrency tests.",
     "kind": "Project",
     "url": "https://github.com/rithika20252024/ratelimiting",
-    "title": "RateShield \u2014 API Rate Limiter & Gateway",
+    "title": "RateShield — API Rate Limiter & Gateway",
     "technologies": "Java 17, Spring Boot, Multithreading"
   },
   {
