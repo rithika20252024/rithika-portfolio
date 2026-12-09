@@ -28,6 +28,9 @@ Private repositories are labeled; their source code and permissions remain priva
 
 - ExaGuard AI: https://exaguard-ai-delta.vercel.app/ (embedded simulation mode)
 - ReconGuard: https://reconguard-two.vercel.app/ (in-memory demo engine)
-- PulsePay: https://pulsepay-payment-performance-lab-nine.vercel.app/ (payment simulator)
+- PulsePay: https://pulsepay-payment-performance-lab.vercel.app/ (payment simulator)
+- TaskFlow Pro: https://taskflowp-ni3fcwsmf-rithika20252024s-projects.vercel.app/
+- PayStream: https://paystream-3fgj-c26e7c2d0-rithika20252024s-projects.vercel.app/
+- AI-Powered Customer Support Automation: https://ai-powered-customer-support-automation-for-companies-1tw5uzjq1.vercel.app/
 
 The featured section contains nine projects, with ExaGuard AI and ReconGuard first. Academic CGPA is 9.34/10 and the About section describes a third-year student.

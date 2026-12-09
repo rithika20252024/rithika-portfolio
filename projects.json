@@ -93,7 +93,8 @@
     "kind": "Project",
     "url": "https://github.com/rithika20252024/paystream",
     "title": "PayStream — Payment & Double-Entry Ledger Engine",
-    "technologies": "Java 17, Spring Boot, JPA, H2, Docker, JUnit 5"
+    "technologies": "Java 17, Spring Boot, JPA, H2, Docker, JUnit 5",
+    "demo_url": "https://paystream-3fgj-c26e7c2d0-rithika20252024s-projects.vercel.app/"
   },
   {
     "name": "taskflowp",
@@ -103,7 +104,7 @@
     "url": "https://github.com/rithika20252024/taskflowp",
     "title": "TaskFlow Pro — Team Workflow Platform",
     "technologies": "Next.js, React, TypeScript, Express, PostgreSQL, Prisma, Docker",
-    "demo_url": "https://taskflow-flax-nu.vercel.app/"
+    "demo_url": "https://taskflowp-ni3fcwsmf-rithika20252024s-projects.vercel.app/"
   },
   {
     "name": "AI-Powered-Customer-Support-Automation-for-companies",
@@ -113,7 +114,7 @@
     "url": "https://github.com/rithika20252024/AI-Powered-Customer-Support-Automation-for-companies",
     "title": "AI-Powered Customer Support Automation",
     "technologies": "Python, LangGraph, LangChain, RAG, SQLite, React, TypeScript",
-    "demo_url": "https://ai-powered-customer-support-automat-xi.vercel.app/"
+    "demo_url": "https://ai-powered-customer-support-automation-for-companies-1tw5uzjq1.vercel.app/"
   },
   {
     "name": "quarn",
@@ -144,7 +145,7 @@
     "url": "https://github.com/rithika20252024/pulsepay-payment-performance-lab",
     "title": "PulsePay — Payment Reliability Desk",
     "technologies": "React, Node.js, Stripe, Vite, PostgreSQL",
-    "demo_url": "https://pulsepay-payment-performance-lab-nine.vercel.app/"
+    "demo_url": "https://pulsepay-payment-performance-lab.vercel.app/"
   },
   {
     "name": "ml",
