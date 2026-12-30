@@ -286,5 +286,25 @@
     "description": "Fork of the completed JPMC Advanced Software Engineering Forage program project from vagabond-systems/forage-midas-complete.",
     "kind": "Fork",
     "url": "https://github.com/rithika20252024/forage-midas"
+  },
+  {
+    "name": "Twiggy-Genie-food-order",
+    "language": "Python",
+    "description": "Safety-first food ordering with menu search, diet and allergen guardrails, confirmation previews, MCP tools, and delivery tracking.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/Twiggy-Genie-food-order",
+    "demo_url": "https://twiggy-genie-food-ordering-inky.vercel.app/",
+    "title": "Twiggy Genie — AI Food Ordering over MCP",
+    "technologies": "Python, FastAPI, Gemini, MCP, Neon PostgreSQL"
+  },
+  {
+    "name": "frost-route",
+    "language": "TypeScript",
+    "description": "AWS-powered pedestrian routing around winter hazards with accessibility profiles, recency-weighted scoring, and a live walk simulator.",
+    "kind": "Project",
+    "url": "https://github.com/rithika20252024/frost-route",
+    "demo_url": "https://frost-route.amplify.app/",
+    "title": "FrostRoute — Safe Winter Walk Navigator",
+    "technologies": "TypeScript, AWS, Lambda, DynamoDB, Maps"
   }
 ]
